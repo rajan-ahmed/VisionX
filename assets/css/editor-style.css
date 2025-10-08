@@ -1,0 +1,17 @@
+/* Gutenberg Editor Style */
+body.block-editor-page {
+    font-family: 'Poppins', sans-serif;
+    color: #334155;
+}
+
+.wp-block {
+    max-width: 800px;
+}
+
+a {
+    color: #2563eb;
+}
+
+a:hover {
+    color: #1d4ed8;
+}
